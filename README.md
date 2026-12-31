@@ -1,7 +1,7 @@
 <p align="center"><img src="oddly-peek.png" width="76" height="76" alt="OddlyPeek 黄底黑猫"></p>
 <h1 align="center">OddlyPeek · 密码暂显</h1>
 <p align="center"><strong>按住看一眼，松开就隐藏。</strong><br>在原来的输入框里核对已填内容，无需复制，也不用重新输入。</p>
-<p align="center"><a href="https://raw.githubusercontent.com/OddlyLabs/OddlyPeek/main/password-peek.user.js"><strong>安装用户脚本</strong></a>　·　<a href="password-peek.user.js">审阅源码</a>　·　<a href="docs/design.md">设计与测试</a>　·　<a href="LICENSE">MIT</a></p>
+<p align="center"><a href="https://greasyfork.org/zh-CN/scripts/613962-oddlypeek-密码暂显"><strong>从 Greasy Fork 安装</strong></a>　·　<a href="https://raw.githubusercontent.com/OddlyLabs/OddlyPeek/main/password-peek.user.js">GitHub 直装</a>　·　<a href="password-peek.user.js">审阅源码</a>　·　<a href="docs/design.md">设计与测试</a>　·　<a href="LICENSE">MIT</a></p>
 
 ![左侧按住 Ctrl 和鼠标左键时，示例输入框显示虚构内容。右侧松开后同一个框恢复为圆点。](docs/preview.png)
 
@@ -11,7 +11,7 @@
 ## 第一次使用
 
 1. 在浏览器中启用用户脚本管理器，例如 Tampermonkey。先停用其他同类脚本，避免两个脚本同时改变输入框。
-2. 打开 [OddlyPeek 安装文件](https://raw.githubusercontent.com/OddlyLabs/OddlyPeek/main/password-peek.user.js)，检查代码与权限后确认安装。如果只看到源码，在管理器中新建脚本，用文件的完整内容替换模板并保存。无需下载整个仓库。
+2. 在 [Greasy Fork 脚本页](https://greasyfork.org/zh-CN/scripts/613962-oddlypeek-密码暂显) 点击「安装此脚本」，检查代码与权限后确认安装。也可以使用 [GitHub 直装](https://raw.githubusercontent.com/OddlyLabs/OddlyPeek/main/password-peek.user.js)，两个入口任选一个。如果只看到源码，在管理器中新建脚本，用文件的完整内容替换模板并保存。
 3. 刷新一个可信的登录页面，先在空密码框输入一段**虚构文字**，不用提交。先按住 <kbd>Ctrl</kbd>，再在密码框上按住鼠标左键。松开任意一个键，确认文字重新变成圆点。
 
 喜欢键盘操作？用 <kbd>Tab</kbd> 聚焦密码框，再按住 <kbd>Alt</kbd> + <kbd>F8</kbd>。松开即隐藏。任何模式都能用 <kbd>Esc</kbd> 结束查看。每次显示都会启动 **5 秒**自动隐藏计时。
